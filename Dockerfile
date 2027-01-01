@@ -1,5 +1,5 @@
 # vim:set ft=dockerfile:
-FROM condaforge/miniforge3:26.7.2-0
+FROM condaforge/miniforge3:26.9.4-2
 ARG DEBIAN_FRONTEND=noninteractive
 ENV PIP_ROOT_USER_ACTION=ignore
 LABEL org.opencontainers.image.authors="Birdhouse and Ouranosinc"
