@@ -1,5 +1,5 @@
 bump-my-version==1.8.8
-flit==4.1.0
+flit==4.2.0
 pip==26.3.1
 pydantic==2.14.4
 pylint==4.0.9
